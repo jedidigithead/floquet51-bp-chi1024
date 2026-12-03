@@ -1,0 +1,77 @@
+start v2 2026-11-17T10:39:54Z nproc=120
+Mem:             885           7         879           0           3         877
+    Checking for new Julia versions
+  Installing Julia 1.13.1+0.x64.linux.gnu
+         Add Installed Julia channel '1.13.1'
+   Configure Default Julia version set to '1.13.1'.
+julia version 1.13.1
+1db844f1540a198c5620af49247e09fc28e7f61b
+/home/ubuntu/qat_bench/tracker/data/observable-estimations/circuit-models/floquet_mixed_field_ising/floquet_mixed_field_ising_mag_51qx16c.qasm: OK
+ecbd5e768e2cf269bf70e4358082976b70eaf4c4
+0
+/home/ubuntu/qat_bench/env/Manifest.toml: OK
+Status `~/qat_bench/env/Project.toml`
+⌃ [0f8b85d8] JSON3 v1.14.3 [deprecated]
+  [678767b0] NamedGraphs v0.14.0
+  [4de3b72a] TensorNetworkQuantumSimulator v0.4.6 `~/qat_bench/TNQS`
+Info Packages marked with ⌃ have new versions available and may be upgradable.
+Info Packages marked with [deprecated] are no longer maintained. Use `status --deprecated` to see more information.
+/home/ubuntu/qat_bench/env/Manifest.toml: OK
+VERSION=1.13.1 BLAS=LBTConfig([ILP64] libopenblas64_.so, [LP64] libopenblas.so)
+20c74e1a5e7e7a7fb3ada15c301ef30babacd65c1d65c6b48f588a5b0e9e46d9  /home/ubuntu/qat_bench/c1024_cpu.jl
+ce0bb54849111bbc228ef8b0984d53f676442b9c324da455c0b0a96dc32fe24b  /home/ubuntu/qat_bench/fmfi51_pairs_1db844f.json
+a9d9d2026bf9116f8dc67e9c1fd1856a18d5487c738bd8ab5518f6a8f10ae0ce  /home/ubuntu/qat_bench/b0_make_toy.py
+519eaf51194f9666087eaaddecf16e06b77a251a1bf48405d7326a55bba13e54  /home/ubuntu/qat_bench/b0_tnqs.jl
+e985b34a7aa44b165054a8b4ff95271333b904e2b27423dc2decbdcf09dbf218  /home/ubuntu/qat_bench/b0_gate.py
+579e09f18d05ac9f31ffd3b56c14d1aa7762a99141dd01e848886e9010b99d8f  /home/ubuntu/qat_bench/b0_numpy_exact.json
+setup done 2026-11-17T10:41:41Z
+Architecture:                         x86_64
+CPU(s):                               120
+Model name:                           AMD EPYC 7H12 64-Core Processor
+B0_GATE {'M': 1.0998923993810195e-11, 'ZZ_d2': 7.174150162825299e-12, 'ZZ_d3': 2.9166113968415175e-12}
+B0_GATE PASS 2026-11-17T10:44:10Z
+------------
+Bond dimension is 1024
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 1.571221011025565e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 2.7463904448917935e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 3.772335393088204e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 4.519628626959664e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 4.948462758745466e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 5.122380597250802e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 5.1505863666534424e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 4.816800355911255e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+Circuit Simulated, M is 0.4255365f0 - 1.5694122f-8im. Time taken is 794804.8503210545) secs.
+Total fidelity is 0.8441415288097442
+ZZ_d2 is 0.2939351f0 - 1.1432213f-6im (n=71), ZZ_d3 is 0.23751487f0 - 1.3110981f-7im (n=86)
+	Command being timed: "julia --project=/home/ubuntu/qat_bench/env /home/ubuntu/qat_bench/c1024_cpu.jl /home/ubuntu/qat_bench/c1024"
+	User time (seconds): 8764921.21
+	System time (seconds): 998529.88
+	Percent of CPU this job got: 1174%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 230:57:37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 496874292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 170405920879
+	Voluntary context switches: 2776449
+	Involuntary context switches: 18888105
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+julia exit=0 2026-11-27T01:41:47Z

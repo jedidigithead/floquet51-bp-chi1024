@@ -1,0 +1,31 @@
+B1-CPU512 start 2026-10-12T02:22:29Z nproc=30
+------------
+Bond dimension is 512
+Circuit Simulated, M is 0.45640168f0 + 7.2252895f-8im. Time taken is 33326.56198787689) secs.
+Total fidelity is 0.6910539457106997
+┌ Warning: BP did not converge to tolerance 1.0e-5 after 25 iterations (final average message change: 1.197840486254011e-5).
+└ @ TensorNetworkQuantumSimulator ~/qat_bench/TNQS/src/MessagePassing/abstractbeliefpropagationcache.jl:251
+	Command being timed: "julia --project=env b1_cpu_chi512.jl"
+	User time (seconds): 168355.88
+	System time (seconds): 23350.25
+	Percent of CPU this job got: 570%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:20:06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 64319544
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8748710296
+	Voluntary context switches: 138394
+	Involuntary context switches: 331838
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+B1-CPU512 julia exit=0 2026-10-12T11:42:36Z
