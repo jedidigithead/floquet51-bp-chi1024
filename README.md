@@ -47,6 +47,8 @@ Raw outputs are in `results/chi512_cpu/`, `results/chi700/` and `results/chi1024
 ./reproduce.sh 1024    # about 9 days and about 510 GB of RAM on 120 vCPUs
 ```
 
+**Reproduction check.** A fresh clone of this repo ran `./reproduce.sh 64` on a 2-vCPU Linux machine with no warnings. It gave M = 0.56207323 and a fidelity product of 0.27864986 in 110 s of evolution, against the reviewer's χ = 64 values of 0.5620687 and 0.27863917 (#172). The output is in `results/chi64_reproduce_check/`.
+
 `reproduce.sh` does the following:
 - installs Julia 1.13.1 through juliaup;
 - clones TensorNetworkQuantumSimulator.jl at `ecbd5e7` and the tracker at `1db844f`;
