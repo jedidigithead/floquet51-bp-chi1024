@@ -68,6 +68,10 @@ Raw outputs are in `results/chi512_cpu/`, `results/chi700/` and `results/chi1024
 - The simulation code is Joseph Tindall's TensorNetworkQuantumSimulator.jl (MIT). The run script is his reviewer script from tracker issue #172, with only the changes listed above.
 - The circuit is from the quantum advantage tracker (Apache-2.0).
 
+## License
+
+The files in this repo are under the MIT License (`LICENSE`). TensorNetworkQuantumSimulator.jl and the tracker circuit are fetched by `reproduce.sh` and keep their own licenses.
+
 ## Author
 
 Christopher Moore, Quantum Telemarketing, LLC.
